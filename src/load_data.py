@@ -22,7 +22,7 @@ def load_subject(subject_name: str):
     if not file_path.exists():
         raise FileNotFoundError(f"{subject_name} not found.")
 
-    df = pd.read_csv(file_path)
+    df = pd.read_csv(file_path, header=None)
 
     return df
 
